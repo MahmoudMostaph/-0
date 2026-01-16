@@ -1,0 +1,39 @@
+
+{
+  "settings": {
+    "heroTitle": "مرحباً بكم في حلم الوزن والرشاقة",
+    "heroSubtitle": "مركزكم المتكامل لعلاج السمنة والنحافة، تغذية الرياضيين، التغذية العلاجية، وتغذية الأطفال والحوامل.",
+    "heroBannerText": "نضمن لكم نزولاً في الوزن يتراوح بين 4 إلى 12 كيلوغراماً شهرياً ببرامجنا المتخصصة."
+  },
+  "products": [
+    {
+      "id": "1",
+      "name": "Muscle Mass Gainer",
+      "description": "تركيبة متقدمة لزيادة الوزن والكتلة العضلية بفعالية. غني بالبروتين والسعرات الحرارية لدعم نمو العضلات.",
+      "imageUrl": "https://picsum.photos/seed/gainer/400/400",
+      "price": 280,
+      "salePrice": 249,
+      "category": "athlete",
+      "stock": 15
+    },
+    {
+      "id": "2",
+      "name": "Creatine Monohydrate",
+      "description": "كرياتين نقي لتعزيز القوة والأداء البدني أثناء التمارين عالية الكثافة. يساعد على زيادة حجم العضلات.",
+      "imageUrl": "https://picsum.photos/seed/creatine/400/400",
+      "price": 120,
+      "category": "athlete",
+      "stock": 20
+    },
+    {
+      "id": "4",
+      "name": "Clear Whey Protein",
+      "description": "بروتين مصل اللبن الصافي والمنعش. بديل خفيف للعصائر البروتينية التقليدية، مثالي بعد التمرين.",
+      "imageUrl": "https://picsum.photos/seed/whey/400/400",
+      "price": 190,
+      "salePrice": 175,
+      "category": "slimming",
+      "stock": 5
+    }
+  ]
+}

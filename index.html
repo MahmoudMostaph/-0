@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    <meta name="theme-color" content="#111827" />
+    <meta name="description" content="مركز حلم الوزن والرشاقة - المتجر المتكامل لعلاج السمنة والنحافة وتغذية الرياضيين في تبوك. نضمن لك نتائج حقيقية وبرامج تغذية متخصصة." />
+    
+    <!-- Open Graph / WhatsApp / Social Media Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="حلم الوزن والرشاقة | دليلك للرشاقة المثالية" />
+    <meta property="og:description" content="تسوق أفضل المكملات الغذائية واحصل على استشارات التغذية المتخصصة في تبوك." />
+    <meta property="og:image" content="./icon-512.png" />
+    <meta property="og:site_name" content="مركز حلم الوزن" />
+    <meta property="og:url" content="./" />
+
+    <title>حلم الوزن والرشاقة | المتجر الرسمي</title>
+    
+    <link rel="manifest" href="./manifest.json" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Import Map Configuration -->
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://aistudiocdn.com/react@^19.1.1",
+        "react-dom": "https://aistudiocdn.com/react-dom@^19.1.1",
+        "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+        "react/": "https://aistudiocdn.com/react@^19.1.1/",
+        "webworker": "https://aistudiocdn.com/webworker@^0.8.4",
+        "@google/genai": "https://aistudiocdn.com/@google/genai@^0.15.0"
+      }
+    }
+    </script>
+
+    <style>
+      /* تحسينات بصرية أساسية */
+      html { 
+        scroll-behavior: smooth; 
+        background-color: #111827;
+      }
+      body { 
+        -webkit-tap-highlight-color: transparent; 
+        background-color: #111827; 
+        margin: 0; 
+        padding: 0; 
+        min-height: 100vh; 
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        overflow-x: hidden;
+      }
+      #root { min-height: 100vh; }
+      
+      /* شاشة التحميل الاحترافية */
+      .loading-fallback {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: radial-gradient(circle at center, #1f2937 0%, #111827 100%);
+        color: #FBBF24;
+        transition: opacity 0.5s ease;
+      }
+      .loading-logo {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 20px;
+        color: #FBBF24;
+        filter: drop-shadow(0 0 15px rgba(251, 191, 36, 0.3));
+        animation: pulse 2s infinite ease-in-out;
+      }
+      .spinner {
+        width: 40px;
+        height: 40px;
+        border: 3px solid rgba(251, 191, 36, 0.1);
+        border-top: 3px solid #FBBF24;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin-bottom: 20px;
+      }
+      .loading-text {
+        font-size: 1.5rem;
+        font-weight: 800;
+        letter-spacing: 0.05em;
+        margin: 0;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+      }
+      .loading-subtext {
+        color: #9ca3af;
+        font-size: 0.875rem;
+        margin-top: 10px;
+        animation: fadeIn 1.5s infinite alternate;
+      }
+
+      @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+      @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.1); opacity: 0.8; } }
+      @keyframes fadeIn { from { opacity: 0.4; } to { opacity: 1; } }
+
+      /* تخصيص شريط التمرير */
+      ::-webkit-scrollbar { width: 6px; }
+      ::-webkit-scrollbar-track { background: #111827; }
+      ::-webkit-scrollbar-thumb { background: #374151; border-radius: 10px; }
+      ::-webkit-scrollbar-thumb:hover { background: #4b5563; }
+    </style>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-900 text-white antialiased">
+    <noscript>
+      <div style="background: #FBBF24; color: #111827; padding: 20px; text-align: center; font-weight: bold;">
+        يرجى تفعيل الجافاسكريبت في متصفحك لتتمكن من استخدام المتجر.
+      </div>
+    </noscript>
+
+    <div id="root">
+      <!-- شاشة التحميل تظهر هنا حتى يتم تحميل React بالكامل -->
+      <div class="loading-fallback">
+        <svg class="loading-logo" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 12C20 7.02944 16.4183 3 12 3C7.58172 3 4 7.02944 4 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M7.5 10.5C8.5 9.5 10 9 12 9s3.5 0.5 4.5 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M4 12V19C4 20.1046 4.89543 21 6 21H18C19.1046 21 20 20.1046 20 19V12C20 12 18.5 16 12 16C5.5 16 4 12 4 12Z" fill="currentColor" opacity="0.2"/>
+        </svg>
+        <div class="spinner"></div>
+        <h2 class="loading-text">حلم الوزن والرشاقة</h2>
+        <p class="loading-subtext">جاري مزامنة المنتجات وتجهيز المتجر...</p>
+      </div>
+    </div>
+
+    <!-- تأكد من أن المسار صحيح لملف الـ JavaScript الرئيسي -->
+    <script type="module" src="./index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
